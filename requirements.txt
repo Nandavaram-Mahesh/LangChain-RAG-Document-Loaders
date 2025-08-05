@@ -3,15 +3,15 @@ langchain
 langchain-core
 
 # OpenAI Integration
-langchain-openai
-openai
+# langchain-openai
+# openai
 
 # Anthropic Integration
-langchain-anthropic
+# langchain-anthropic
 
 # Google Gemini (PaLM) Integration
-langchain-google-genai
-google-generativeai
+# langchain-google-genai
+# google-generativeai
 
 # Hugging Face Integration
 langchain-huggingface
